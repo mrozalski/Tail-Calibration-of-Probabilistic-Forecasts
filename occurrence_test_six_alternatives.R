@@ -54,7 +54,7 @@ if (only_null && only_power) stop('Choose only one of --only-null or --only-powe
 run_null <- !only_power
 run_power <- !only_null
 low_strength <- as.numeric(get_opt('--lowest-strength=','0.55'))
-high_strong_strength <- as.numeric(get_opt('--strong-highest-strength=','0.65'))
+high_strong_strength <- as.numeric(get_opt('--strong-highest-strength=','0.35'))
 high_weak_strength <- as.numeric(get_opt('--weak-highest-strength=','0.20'))
 opp_low_strength <- as.numeric(get_opt('--opposite-low-strength=','0.18'))
 opp_over_strength <- as.numeric(get_opt('--opposite-over-strength=','0.65'))
